@@ -32,7 +32,7 @@ export default function AppLayout() {
               })}
             </Stack>
             <Box sx={{ flexGrow: 1 }} />
-            <Chip label="Demo workspace" size="small" variant="outlined" sx={{ display: { xs: 'none', md: 'inline-flex' } }} />
+            {/* <Chip label="Demo workspace" size="small" variant="outlined" sx={{ display: { xs: 'none', md: 'inline-flex' } }} /> */}
             <Button component={Link} to="/leads/new" variant="contained" startIcon={<AddRounded />}>Add lead</Button>
           </Toolbar>
         </Container>
@@ -40,9 +40,9 @@ export default function AppLayout() {
       <Container component="main" maxWidth="xl" sx={{ py: { xs: 3, md: 4 }, minHeight: 'calc(100vh - 130px)' }}>
         <Outlet />
       </Container>
-      <Container maxWidth="xl" sx={{ pb: 3 }}>
+      {/* <Container maxWidth="xl" sx={{ pb: 3 }}>
         <Typography variant="caption" color="text.secondary">EstateFlow • Demo workspace — fictional data only</Typography>
-      </Container>
+      </Container> */}
     </ListingContext.Provider>
   )
 }
