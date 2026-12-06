@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { AppBar, Box, Button, Chip, Container, Stack, Toolbar, Typography } from '@mui/material';
+import { AppBar, Box, Button, Container, Stack, Toolbar, Typography } from '@mui/material';
 import ApartmentRounded from '@mui/icons-material/ApartmentRounded';
 import AddRounded from '@mui/icons-material/AddRounded';
 import SpaceDashboardOutlined from '@mui/icons-material/SpaceDashboardOutlined';
