@@ -1,0 +1,4 @@
+import { MenuItem, Select } from '@mui/material';
+import { STATUSES, STATUS_COLORS, STATUS_BACKGROUNDS } from '../../constants/lead';
+import type { LeadStatus } from '../../types/lead';
+export function StatusSelect({ status, onChange, disabled = false }: { status: LeadStatus; onChange: (status: LeadStatus) => void; disabled?: boolean }) { return <Select size="small" value={status} onChange={e => onChange(e.target.value as LeadStatus)} disabled={disabled} onClick={e => e.stopPropagation()} inputProps={{ 'aria-label': 'Lead status' }} sx={{ bgcolor: STATUS_BACKGROUNDS[status], color: STATUS_COLORS[status], fontSize: '0.75rem', fontWeight: 650, borderRadius: 2, minWidth: 114, '& .MuiSelect-select': { py: .65 }, '& fieldset': { border: 0 } }}>{STATUSES.map(item => <MenuItem value={item} key={item}>{item}</MenuItem>)}</Select>; }
